@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Cable Reel Return Form / 退盘申请表生成器"
+  short_description: "Generate cable reel return/refund application form from business order Excel"
+  default_prompt: "Use $cable-reel-return to generate a cable reel return form from this business order file."
